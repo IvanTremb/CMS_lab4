@@ -1,0 +1,69 @@
+/* Список заметок */
+.usm-notes {
+    list-style: none;
+    margin: 20px 0;
+    padding: 0;
+    display: grid;
+    gap: 15px;
+}
+
+/* Карточка заметки */
+.usm-note {
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-left: 5px solid #9ca3af;
+    border-radius: 6px;
+    padding: 15px 20px;
+}
+
+.usm-note__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.usm-note__title {
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.usm-note__badge {
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    padding: 3px 10px;
+    border-radius: 12px;
+    color: #fff;
+    background: #9ca3af;
+    white-space: nowrap;
+}
+
+.usm-note__date {
+    margin: 5px 0;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.usm-note__excerpt p {
+    margin: 5px 0 0;
+}
+
+/* Цвета по приоритету */
+.usm-note--high { border-left-color: #dc2626; }
+.usm-note--high .usm-note__badge { background: #dc2626; }
+
+.usm-note--medium { border-left-color: #f59e0b; }
+.usm-note--medium .usm-note__badge { background: #f59e0b; }
+
+.usm-note--low { border-left-color: #16a34a; }
+.usm-note--low .usm-note__badge { background: #16a34a; }
+
+/* Сообщение «Нет заметок» */
+.usm-notes-empty {
+    padding: 15px 20px;
+    background: #fef3c7;
+    border-left: 5px solid #f59e0b;
+    border-radius: 6px;
+}
